@@ -1,0 +1,211 @@
+body {
+    
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+}
+
+
+
+header {
+    background: linear-gradient(135deg, #11db0d, #22a5b3 ,#a777e3);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 110000;
+}
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 150px;
+}
+ 
+.post {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    animation: slide 1s linear forwards ;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+ 
+.post:hover {
+    
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+ 
+.post img {
+    margin-right: 25px;
+    border-radius: 8px;
+    
+    width: 150px;
+    height: 100px;
+}
+.logo {
+    width: 150px;
+
+    
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+   display: flex;
+   justify-content: space-between;
+    padding: 0 20px;
+}
+ 
+.logo-link {
+    display: inline-block;
+}
+
+.main-nav .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2em;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+ 
+/* Hover и активный пункт выглядят одинаково */
+.nav-link:hover,
+.nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.dropdown {
+     position: relative;
+
+}
+ 
+.main-nav .dropdown-menu {
+  
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 5px 0;
+    margin: 0;
+    list-style: none;
+    min-width: 200px;
+    position: absolute;
+top: 100%;
+left: 0;
+    transition: all 0.3s ease;
+ opacity: 0;
+ z-index: 5848;
+}
+ 
+/* При наведении на .dropdown - меню появляется */
+.main-nav .dropdown:hover .dropdown-menu {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+.main-nav .dropdown-menu li {
+    display: block;
+    width: 100%;
+}
+ 
+.dropdown-menu a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+    transition: all 0.2s ease;
+
+    box-sizing: border-box;
+}
+ 
+.dropdown-menu a:hover {
+    background-color: #f5f5f5;
+    color: #6e8efb;
+}
+.post-a {
+  background-color: #a777e3;
+  padding: 8px 18px;
+  border-radius: 18px;
+  color: #f5f7fa;
+  text-decoration: none;
+    animation: pulse 2s infinite ;
+    transition: 0.5s;
+}
+
+.post-a:hover  {
+    animation: none;
+    background-color: #35a317;
+
+}
+footer {
+    background: linear-gradient(135deg, #06ea1d, #22a5b3 ,#a777e3);
+    color: white;
+    
+
+}
+.footer-content{
+ padding: 0 20px;
+ max-width: 1200px;
+    margin: 0 auto;
+    
+}
+.footer-columns {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.footer-column{
+    padding: 10px;
+}
+.footer-bottom{
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+
+
+@keyframes slide {
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+       opacity: 1;
+        transform: translateY(0px);   
+    }
+}
+
+@keyframes pulse {
+    0%{
+        box-shadow: 0 0 0 0 #3D99B8;
+        
+    }
+     70%{
+        box-shadow: 0 0 10px 0 #3D99B8;
+        
+    }
+     100%{
+        box-shadow: 0 0 0 0 #3D99B8;
+        
+    }
+}

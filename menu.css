@@ -1,0 +1,104 @@
+
+
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+   
+    padding: 0 20px;
+}
+ 
+.logo-link {
+    display: inline-block;
+}
+
+.main-nav .nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2em;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+ 
+/* Hover и активный пункт выглядят одинаково */
+.nav-link:hover,
+.nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.dropdown {
+     position: relative;
+}
+ 
+.main-nav .dropdown-menu {
+  
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 5px 0;
+    margin: 0;
+    list-style: none;
+    min-width: 200px;
+
+
+
+    transition: all 0.3s ease;
+
+}
+ 
+/* При наведении на .dropdown - меню появляется */
+.main-nav .dropdown:hover .dropdown-menu {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+.main-nav .dropdown-menu li {
+    display: block;
+    width: 100%;
+}
+ 
+.dropdown-menu a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+    transition: all 0.2s ease;
+
+    box-sizing: border-box;
+}
+ 
+.dropdown-menu a:hover {
+    background-color: #f5f5f5;
+    color: #6e8efb;
+}
+.main-nav .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    pointer-events: none;
+
+}
+.main-nav .dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+}
